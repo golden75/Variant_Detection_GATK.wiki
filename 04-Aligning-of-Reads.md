@@ -2,6 +2,15 @@ Using BWA aligner we are going to align the reads to the reference fasta file.
 
 Since we have paired-end reads command will look like:
 <pre>
+d1=raw_data
+d2=align
+
+if [ ! -d ../${d2} ]; then
+        mkdir -p ../${d2}
+fi
+
+cd ../${d2}
+
 module load bwa/0.7.17
 bwa mem -t 8 ${hg19} ../${d1}/${INPUT_FILE_NAME}${R1} ../${d1}/${INPUT_FILE_NAME}${R2} -o ${INPUT_FILE_NAME}.sam
 </pre>
