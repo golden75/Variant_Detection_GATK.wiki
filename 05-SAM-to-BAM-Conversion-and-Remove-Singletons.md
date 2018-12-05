@@ -23,3 +23,26 @@ This will create BAM format files:
 ├── SRR1518158.sam
 └── SRR1518253.sam
 </pre>
+
+
+### Remove Singletons
+The unmapped reads are called singletons. The samtools flags can be used to remove these tagged reads.  
+Using the following command we will remove the singletons:
+<pre>
+module load samtools/1.7
+samtools view -@ 8 -F 0x04 -b ${INPUT_FILE_NAME}.bam > ${INPUT_FILE_NAME}_filtered.bam
+</pre>
+
+This will produce BAM files:
+<pre>
+<strong>align/</strong>
+├── SRR1517848.bam
+├── SRR1517878.bam
+├── SRR1517884.bam
+├── SRR1517906.bam
+├── SRR1517991.bam
+├── SRR1518011.bam
+├── SRR1518158.bam
+└── SRR1518253.bam
+</pre>
+
