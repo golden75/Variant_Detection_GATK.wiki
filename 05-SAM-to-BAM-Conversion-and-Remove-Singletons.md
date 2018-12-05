@@ -14,14 +14,14 @@ samtools view -@ 8 -bS ${INPUT_FILE_NAME}.sam > ${INPUT_FILE_NAME}.bam </pre>
 This will create BAM format files:
 <pre>
 <strong>align/</strong>
-├── SRR1517848.sam
-├── SRR1517878.sam
-├── SRR1517884.sam
-├── SRR1517906.sam
-├── SRR1517991.sam
-├── SRR1518011.sam
-├── SRR1518158.sam
-└── SRR1518253.sam
+├── SRR1517848.bam
+├── SRR1517878.bam
+├── SRR1517884.bam
+├── SRR1517906.bam
+├── SRR1517991.bam
+├── SRR1518011.bam
+├── SRR1518158.bam
+└── SRR1518253.bam
 </pre>
 
 
@@ -36,13 +36,13 @@ samtools view -@ 8 -F 0x04 -b ${INPUT_FILE_NAME}.bam > ${INPUT_FILE_NAME}_filter
 This will produce BAM files:
 <pre>
 <strong>align/</strong>
-├── SRR1517848.bam
-├── SRR1517878.bam
-├── SRR1517884.bam
-├── SRR1517906.bam
-├── SRR1517991.bam
-├── SRR1518011.bam
-├── SRR1518158.bam
-└── SRR1518253.bam
+├── SRR1517848_filtered.bam
+├── SRR1517878_filtered.bam
+├── SRR1517884_filtered.bam
+├── SRR1517906_filtered.bam
+├── SRR1517991_filtered.bam
+├── SRR1518011_filtered.bam
+├── SRR1518158_filtered.bam
+└── SRR1518253_filtered.bam
 </pre>
 
