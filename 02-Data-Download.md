@@ -1,3 +1,6 @@
+For this pipe line we are using **NA12878** test sample
+
+
 <pre style="color: silver; background: black;">
 d1="raw_data"
 
