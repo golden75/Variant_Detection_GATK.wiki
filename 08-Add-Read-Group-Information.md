@@ -55,10 +55,9 @@ readgroup/
 
 #### How to check the reads have read group information ?
 You can do this by quick samtools and unix commands using:  
-<pre>samtools view -H SRR1517848_rg.bam | grep '^@RG'</pre>
+`samtools view -H SRR1517848_rg.bam | grep '^@RG'`  
 which will give you:
-<pre>
-@RG	ID:group1	LB:1	PL:illumina	SM:SRR1517848	PU:barcode</pre>
+<pre>@RG	ID:group1	LB:1	PL:illumina	SM:SRR1517848	PU:barcode</pre>
 
 The presence of the `@RG` tags indicate the presence of read groups. Each read group has a `SM` tag, indicating the sample from which the reads belonging to that read group originate.
 
