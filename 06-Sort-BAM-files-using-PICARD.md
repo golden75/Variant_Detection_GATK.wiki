@@ -6,6 +6,8 @@ Once the singletons removed the BAM files are sorted using PICARD tools. For GAT
 * The BAM file must pass Picard ValidateSamFile validation
 
 
+In order to pass the files into Picard for processing in this step we will sort the aligned reads in the coordinate order.
+
 The command is as follows:
 <pre>
 module load picard/2.9.2
@@ -17,3 +19,17 @@ java -jar $PICARD SortSam \
         SORT_ORDER=coordinate \
         CREATE_INDEX=True
 </pre>
+
+This will create sorted BAM format files:
+<pre>
+<strong>align/</strong>
+├── SRR1517848_filtered_sort.bam
+├── SRR1517878_filtered_sort.bam
+├── SRR1517884_filtered_sort.bam
+├── SRR1517906_filtered_sort.bam
+├── SRR1517991_filtered_sort.bam
+├── SRR1518011_filtered_sort.bam
+├── SRR1518158_filtered_sort.bam
+└── SRR1518253_filtered_sort.bam
+</pre>
+
