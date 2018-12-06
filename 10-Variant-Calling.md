@@ -12,7 +12,7 @@ gatk HaplotypeCaller \
         --output ${INPUT_FILE_NAME}_haplotype.vcf
 </pre>
 
-This creates a VCF file called _haplotype.vcf, containing all the variant sites the HaplotypeCaller evaluate and it contains both SNPs and Indels.
+This creates a VCF file called ${INPUT_FILE_NAME}_haplotype.vcf, containing all the variant sites the HaplotypeCaller evaluate and it contains both SNPs and Indels.
 <pre>
 <strong>haplotypes/</strong>
 ├── SRR1517848_haplotype.vcf
