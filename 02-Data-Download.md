@@ -16,7 +16,8 @@ cd ../${d1}
 fastq-dump --split-files ${INPUT_FILE_NAME}
 </pre>
 
-which downloads the paired-end interleveled fastq file into R1 and R2, which gets:
+In this step we will download the paired-end interleveled fastq files from the NCBI SRA database. While downloading we will be splitting the fastq files into two fastq files; forward and reverse (R1 and R2)strand by using `--split-files` command, which gives us:
+
 <pre>
 raw_data/
 ├── SRR1517848_1.fastq
