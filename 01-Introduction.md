@@ -4,6 +4,13 @@ Genome-wide sequencing methods have provided a method of deep understanding in t
 The exome is the part of the genome composed of exons, the sequences which, when transcribed, remain within the mature RNA after introns are removed by RNA splicing and contribute to the final protein product encoded by that gene. It consists of all DNA that is transcribed into mature RNA in cells of any type, as distinct from the transcriptome, which is the RNA that has been transcribed only in a specific cell population. The exome of the human genome consists of roughly 180,000 exons constituting about 1% of the total genome. There is two main experimental techniques in use in exome capture; which is solution based and array based method.
 
 
+Ref:
+1. Ahn, Y. J., Markkandan, K., Baek, I. P., Mun, S., Lee, W., Kim, H. S., & Han, K. (2018). An efficient and tunable parameter to improve variant calling for whole genome and exome sequencing data. Genes and Genomics, 40(1), 39–47. https://doi.org/10.1007/s13258-017-0608-6
+2. Warr, A., Robert, C., Hume, D., Archibald, A., Deeb, N., & Watson, M. (2015). Exome Sequencing: Current and Future Perspectives. G3&amp;#58; Genes|Genomes|Genetics, 5(8), 1543–1550. https://doi.org/10.1534/g3.115.018564 
+3. Van der Auwera, G. A., Carneiro, M. O., Hartl, C., Poplin, R., Del Angel, G., Levy-Moonshine, A., … DePristo, M. A. (2002). Current Protocols in Bioinformatics. Current protocols in bioinformatics (Vol. 43). NIH Public Access. https://doi.org/10.1002/0471250953
+
+
+
 We use SRP019719 Illumina Exome Samples
 
 Bioproject https://www.ncbi.nlm.nih.gov/bioproject/PRJNA193293/ 
